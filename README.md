@@ -1,5 +1,7 @@
 # Agentic Threat & Anomaly Simulator untuk API
 
+[![CI](https://github.com/nazaa-arch/agentic-api-threat-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/agentic-api-threat-simulator/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Zero-dependency Python security simulator untuk menguji ketahanan endpoint API dan autentikasi aplikasi terhadap pola serangan otonom terkoordinasi (selaras dengan mitigasi ancaman agentic AI **Komdigi & BSSN** serta **OWASP API Security Top 10**).
 
 ## Tujuan
